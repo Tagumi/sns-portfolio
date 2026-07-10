@@ -13,7 +13,7 @@ export default function ReelVideo({ src }: { src: string }) {
         src={src}
         controls
         preload="metadata"
-        className="w-full h-full object-cover"
+        className="custom-video-controls w-full h-full object-cover"
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
       />
@@ -22,7 +22,7 @@ export default function ReelVideo({ src }: { src: string }) {
           type="button"
           aria-label="再生する"
           onClick={() => ref.current?.play()}
-          className="absolute inset-0 flex items-center justify-center bg-ink/20"
+          className="absolute inset-0 z-10 flex items-center justify-center bg-ink/20"
         >
           <span className="flex items-center justify-center w-20 h-20 rounded-full bg-ivory/90 text-ink text-3xl pl-1">
             ▷

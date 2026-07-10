@@ -22,7 +22,14 @@ export default function Works() {
           {works.items.map((item, i) => (
             <Reveal key={item.title} delay={(i % 4) * 100}>
               <article className="group">
-                <div className="relative aspect-[4/5] bg-ivory-soft border border-line overflow-hidden">
+                <p className="text-[11px] tracking-[0.2em] uppercase text-gold">
+                  {item.category}
+                </p>
+                <h3 className="mt-2 font-serif text-lg text-ink">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink-soft font-light">
+                  {item.description}
+                </p>
+                <div className="relative aspect-[4/5] bg-ivory-soft border border-line overflow-hidden mt-6">
                   {item.link ? (
                     <>
                       <iframe
@@ -59,13 +66,6 @@ export default function Works() {
                     </div>
                   )}
                 </div>
-                <p className="mt-6 text-[11px] tracking-[0.2em] uppercase text-gold">
-                  {item.category}
-                </p>
-                <h3 className="mt-2 font-serif text-lg text-ink">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-ink-soft font-light">
-                  {item.description}
-                </p>
               </article>
             </Reveal>
           ))}

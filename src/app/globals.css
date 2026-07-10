@@ -42,3 +42,10 @@ body {
   opacity: 1;
   transform: translateY(0);
 }
+
+/* Hide the browser's built-in large center play button so only our
+   custom play icon shows (avoids a duplicate icon on mobile Safari/Chrome). */
+.custom-video-controls::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
