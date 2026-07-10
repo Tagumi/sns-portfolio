@@ -44,8 +44,10 @@ body {
 }
 
 /* Hide the browser's built-in large center play button so only our
-   custom play icon shows (avoids a duplicate icon on mobile Safari/Chrome). */
-.custom-video-controls::-webkit-media-controls-start-playback-button {
+   custom play icon shows (avoids a duplicate icon on mobile Safari/Chrome).
+   Safari uses -start-playback-button; Chrome/Android use -overlay-play-button. */
+.custom-video-controls::-webkit-media-controls-start-playback-button,
+.custom-video-controls::-webkit-media-controls-overlay-play-button {
   display: none !important;
   -webkit-appearance: none;
 }
