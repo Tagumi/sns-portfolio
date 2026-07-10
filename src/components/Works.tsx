@@ -26,7 +26,7 @@ export default function Works() {
                   {item.category}
                 </p>
                 <h3 className="mt-2 font-serif text-lg text-ink">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-ink-soft font-light">
+                <p className="mt-2 min-h-12 text-sm leading-relaxed text-ink-soft font-light">
                   {item.description}
                 </p>
                 <div className="relative aspect-[4/5] bg-ivory-soft border border-line overflow-hidden mt-6">
