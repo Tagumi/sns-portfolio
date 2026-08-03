@@ -33,17 +33,15 @@ export const siteContent = {
   featured: {
     eyebrow: "For This Position",
     title: "本案件向けポートフォリオ",
-    description: "今回ご紹介いただきましたお仕事に向けてサンプルを制作してみました。",
-    tools: "使用ツール：Kling.ai / CapCut / PhotoShop",
+    description:
+      "今回ご紹介いただきました「広告動画編集クリエイター」のお仕事に向けて、「アロマ」「ラグジュアリー」をテーマにサンプルを制作してみました。",
+    tools: "使用ツール：Premiere Pro / After Effects / Kling.ai / CapCut / PhotoShop",
     reels: [
-      { title: "リールサンプル 01", video: "/videos/reel1.mp4" },
-      { title: "リールサンプル 02", video: "/videos/reel2.mp4" },
+      { title: "リールサンプル 01", video: "/videos/serene-reel.mp4" },
+      { title: "リールサンプル 02", video: "/videos/reel1.mp4" },
       { title: "リールサンプル 03", video: "/videos/reel3_re.mp4" },
     ],
-    images: [
-      { title: "EC画像サンプル01", image: "/works/product-4.png" },
-      { title: "EC画像サンプル02", image: "/works/product-3.png", noBorder: true },
-    ] as FeaturedImage[],
+    images: [] as FeaturedImage[],
   },
   about: {
     eyebrow: "About",
@@ -82,6 +80,18 @@ export const siteContent = {
         category: "Canva",
         description: "SNS向けの動画や広告制作を担当",
         image: "/works/canva-portfolio.png",
+      },
+      {
+        title: "EC画像サンプル01",
+        category: "EC / 広告",
+        description: "ECサイト・広告用の商品画像を制作。",
+        image: "/works/product-4.png",
+      },
+      {
+        title: "EC画像サンプル02",
+        category: "EC / 広告",
+        description: "ECサイト・広告用の商品画像を制作。",
+        image: "/works/product-3.png",
       },
       {
         title: "WordPressサイト構築",
