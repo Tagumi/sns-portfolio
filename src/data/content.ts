@@ -35,7 +35,7 @@ export const siteContent = {
     title: "本案件向けポートフォリオ",
     description:
       "今回ご紹介いただきました「広告動画編集クリエイター」のお仕事に向けて、「アロマ」「ラグジュアリー」をテーマにサンプルを制作してみました。",
-    tools: "使用ツール：Premiere Pro / After Effects / Kling.ai / CapCut / PhotoShop",
+    tools: "使用ツール：Premiere Pro / After Effects / Firefly / Kling.ai / PhotoShop",
     reels: [
       { title: "リールサンプル 01", video: "/videos/serene-reel.mp4" },
       { title: "リールサンプル 02", video: "/videos/reel1.mp4" },
